@@ -1,0 +1,110 @@
+/* CSS Variables */
+:root {
+  --bg-color: #fff;
+  --text-color: #333;
+  --link-hover-color: #007bff;
+  --btn-bg: #102E50;
+  --btn-border: #004085;
+  --btn-hover-bg: #004080;
+  --btn-hover-border: #002752;
+}
+
+[data-theme="dark"] {
+  --bg-color: #121212;
+  --text-color: #e0e0e0;
+  --link-hover-color: #66b2ff;
+  --btn-bg: #1e88e5;
+  --btn-border: #1565c0;
+  --btn-hover-bg: #0d47a1;
+  --btn-hover-border: #082b64;
+}
+
+/* .btn{
+  background-color: var(--btn-bg) !important;
+}
+
+.btn:hover{
+  background-color: var(--btn-hover-bg) !important;
+} */
+
+body { 
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  padding-top: 80px;  
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a:hover {
+  color: var(--link-hover-color);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+/* Paragraph */
+p {
+  margin-bottom: 1rem;
+}
+
+/* Forms (minimal tweaks) */
+input,
+textarea,
+button {
+  font-family: inherit;
+}
+
+/* Utility Classes */
+.text-muted {
+  color: #6c757d;
+}
+
+/* Button styles using CSS variables */
+.btn-primary {
+  background-color: var(--btn-bg) !important;
+  border-color: var(--btn-border) !important;
+color: #fff !important;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: var(--btn-hover-bg) !important;
+  border-color: var(--btn-hover-border) !important;
+}
